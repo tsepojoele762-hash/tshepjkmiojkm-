@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IWB PTY LTD - Home</title>
+        <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        header { background: #333; color: #fff; padding: 10px; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 24px; }
+        nav { display: flex; }
+        nav ul { list-style: none; margin: 0; padding: 0; display: flex; }
+        nav li { margin-left: 20px; }
+        nav a { color: #fff; text-decoration: none; }
+        #menu-toggle { display: none; }
+        .menu-icon { display: none; cursor: pointer; }
+        .hero { background: #eee; padding: 50px 20px; text-align: center; }
+        .hero h1 { margin: 0; }
+        .content { display: flex; flex-wrap: wrap; padding: 20px; }
+        .column { flex: 1; min-width: 300px; padding: 10px; }
+        footer { background: #333; color: #fff; text-align: center; padding: 10px; }
+        @media (max-width: 768px) {
+            nav ul { display: none; flex-direction: column; position: absolute; top: 60px; left: 0; width: 100%; background: #333; }
+            nav li { margin: 10px 0; text-align: center; }
+            .menu-icon { display: block; font-size: 24px; }
+            #menu-toggle:checked ~ ul { display: flex; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">IWB PTY LTD</div>
+        <nav>
+            <label for="menu-toggle" class="menu-icon">&#9776;</label>
+            <input type="checkbox" id="menu-toggle">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <h1>Fighting e-Waste, Forging a Sustainable Future</h1>
+        <p>Join us in reducing electronic waste for a greener planet.</p>
+        <a href="services.html"><button>Learn More</button></a>
+    </section>
+    <section class="content">
+        <div class="column">
+            <h2>Our Mission</h2>
+            <p>IWB PTY LTD is committed to sustainable e-waste management, recycling electronics responsibly.</p>
+        </div>
+        <div class="column">
+            <h2>The Problem of e-Waste</h2>
+            <p>Electronic waste is growing rapidly, harming the environment with toxic materials.</p>
+        </div>
+    </section>
+    <footer>
+        © 2023 IWB PTY LTD. All rights  reserved. <a href="contact.html">Contact Us</a>
+    </footer>
+</body>
+</html>
